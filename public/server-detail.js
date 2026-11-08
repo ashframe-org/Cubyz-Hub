@@ -142,7 +142,7 @@ function renderCreateConnectionMethodChips() {
   });
 }
 
-const CUBBIE_DOWNLOAD_VERSION = "1.3.0";
+const CUBBIE_DOWNLOAD_VERSION = "1.3.2";
 const CUBBIE_BUILDS = [
   { id: "win", label: "Windows", file: "cubbie-win-x64.exe" },
   { id: "mac-arm", label: "macOS (Apple Silicon)", file: "cubbie-macos-arm64" },
