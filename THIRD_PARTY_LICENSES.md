@@ -28,3 +28,9 @@ licences and their notices ship with the installed packages.
 - GPL-3.0: <https://www.gnu.org/licenses/gpl-3.0.html>
 
 Copyright of each component remains with its respective authors.
+
+## Cubyz game assets
+
+`public/models-official/` and `public/assets/Snale_Avatar.webp` are assets from
+the Cubyz project, used under GPL-3.0. Copyright remains with the Cubyz
+authors.
