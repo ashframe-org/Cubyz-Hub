@@ -7,7 +7,7 @@ import { createNotification } from "../services/notifications.js";
 
 const router = express.Router();
 
-const CHANGELOG_ADMIN_USERNAME = "iNiKKo";
+const CHANGELOG_ADMIN_USERNAME = process.env.ADMIN_USERNAME || "iNiKKo";
 
 
 async function broadcastChangelogEntry(entryId, title) {

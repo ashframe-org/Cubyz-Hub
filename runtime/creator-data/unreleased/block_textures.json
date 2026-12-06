@@ -1,0 +1,3728 @@
+{
+  "aerosoil": {
+    "texture": "aerosoil",
+    "top": "aerosoil",
+    "bottom": "aerosoil",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "amber_block": {
+    "texture": "amber_block",
+    "top": "amber_block",
+    "bottom": "amber_block",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "amber_ore": {
+    "texture": "amber_ore",
+    "top": "amber_ore",
+    "bottom": "amber_ore",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "ash": {
+    "texture": "ash",
+    "top": "ash",
+    "bottom": "ash",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "baobab_log": {
+    "texture": "baobab_log",
+    "top": "baobab_log_top",
+    "bottom": "baobab_log_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "baobab_top": {
+    "texture": "baobab_log",
+    "top": "baobab_log",
+    "bottom": "baobab_log_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "bars/copper": {
+    "texture": "bars/copper",
+    "top": "bars/copper",
+    "bottom": "bars/copper",
+    "model": "bars",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "bars/gold": {
+    "texture": "bars/gold",
+    "top": "bars/gold",
+    "bottom": "bars/gold",
+    "model": "bars",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "bars/iron": {
+    "texture": "bars/iron",
+    "top": "bars/iron",
+    "bottom": "bars/iron",
+    "model": "bars",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "bars/meteorite": {
+    "texture": "bars/meteorite",
+    "top": "bars/meteorite",
+    "bottom": "bars/meteorite",
+    "model": "bars",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "bars/silver": {
+    "texture": "bars/silver",
+    "top": "bars/silver",
+    "bottom": "bars/silver",
+    "model": "bars",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "bars/uranium": {
+    "texture": "bars/uranium",
+    "top": "bars/uranium",
+    "bottom": "bars/uranium",
+    "model": "bars",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "basalt/bricks": {
+    "texture": "basalt/bricks",
+    "top": "basalt/bricks",
+    "bottom": "basalt/bricks",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "basalt/pillar": {
+    "texture": "basalt/pillar",
+    "top": "basalt/pillar_top",
+    "bottom": "basalt/pillar_bottom",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "basalt/rough": {
+    "texture": "basalt/rough",
+    "top": "basalt/rough",
+    "bottom": "basalt/rough",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "basalt/smooth": {
+    "texture": "basalt/smooth",
+    "top": "basalt/smooth",
+    "bottom": "basalt/smooth",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "basalt/tile": {
+    "texture": "basalt/tile",
+    "top": "basalt/tile",
+    "bottom": "basalt/tile",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "basalt/wall": {
+    "texture": "basalt/wall",
+    "top": "basalt/wall_top",
+    "bottom": "basalt/wall_top",
+    "model": "wall",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "bellows": {
+    "texture": "bellows/side",
+    "top": "bellows/top",
+    "bottom": "bellows/bottom",
+    "model": "bellows",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "birch_log": {
+    "texture": "birch_log",
+    "top": "birch_log_top",
+    "bottom": "birch_log_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "birch_top": {
+    "texture": "birch_log",
+    "top": "birch_log",
+    "bottom": "birch_log_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "bluebells": {
+    "texture": "bluebells",
+    "top": "bluebells",
+    "bottom": "bluebells",
+    "model": "cross",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "bolete": {
+    "texture": "bolete_side",
+    "top": "bolete_top",
+    "bottom": "bolete_bottom",
+    "model": "cube",
+    "rotation": "torch",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "bolete_cap": {
+    "texture": "bolete_cap",
+    "top": "bolete_cap",
+    "bottom": "bolete_cap",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "bolete_stem": {
+    "texture": "bolete_stem",
+    "top": "bolete_stem",
+    "bottom": "bolete_stem",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "branch/baobab": {
+    "texture": "branch/baobab/half_line",
+    "top": "branch/baobab/cross",
+    "bottom": "branch/baobab/half_line",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "branch/birch": {
+    "texture": "branch/birch/half_line",
+    "top": "branch/birch/cross",
+    "bottom": "branch/birch/half_line",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "branch/bolete": {
+    "texture": "branch/bolete/half_line",
+    "top": "branch/bolete/cross",
+    "bottom": "branch/bolete/half_line",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "branch/cactus": {
+    "texture": "branch/cactus/half_line",
+    "top": "branch/cactus/cross",
+    "bottom": "branch/cactus/half_line",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "branch/candy_cane": {
+    "texture": "branch/candy_cane/half_line",
+    "top": "branch/candy_cane/cross",
+    "bottom": "branch/candy_cane/half_line",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "branch/cirrus": {
+    "texture": "branch/cirrus/half_line",
+    "top": "branch/cirrus/cross",
+    "bottom": "branch/cirrus/half_line",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "branch/glimmergill": {
+    "texture": "branch/glimmergill/half_line",
+    "top": "branch/glimmergill/cross",
+    "bottom": "branch/glimmergill/half_line",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "branch/leafy/baobab": {
+    "texture": "leaves/baobab",
+    "top": "leaves/baobab",
+    "bottom": "leaves/baobab",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "branch/leafy/birch": {
+    "texture": "leaves/birch",
+    "top": "leaves/birch",
+    "bottom": "leaves/birch",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "branch/leafy/cirrus": {
+    "texture": "leaves/cirrus",
+    "top": "leaves/cirrus",
+    "bottom": "leaves/cirrus",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "branch/leafy/mahogany": {
+    "texture": "leaves/mahogany",
+    "top": "leaves/mahogany",
+    "bottom": "leaves/mahogany",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "branch/leafy/oak": {
+    "texture": "leaves/oak",
+    "top": "leaves/oak",
+    "bottom": "leaves/oak",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "branch/leafy/palm": {
+    "texture": "leaves/palm",
+    "top": "leaves/palm",
+    "bottom": "leaves/palm",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "branch/leafy/pine": {
+    "texture": "leaves/pine",
+    "top": "leaves/pine",
+    "bottom": "leaves/pine",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "branch/leafy/willow": {
+    "texture": "leaves/willow",
+    "top": "leaves/willow",
+    "bottom": "leaves/willow",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "branch/mahogany": {
+    "texture": "branch/mahogany/half_line",
+    "top": "branch/mahogany/cross",
+    "bottom": "branch/mahogany/half_line",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "branch/oak": {
+    "texture": "branch/oak/half_line",
+    "top": "branch/oak/cross",
+    "bottom": "branch/oak/half_line",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "branch/palm": {
+    "texture": "branch/palm/half_line",
+    "top": "branch/palm/cross",
+    "bottom": "branch/palm/half_line",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "branch/pine": {
+    "texture": "branch/pine/half_line",
+    "top": "branch/pine/cross",
+    "bottom": "branch/pine/half_line",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "branch/toadstool": {
+    "texture": "branch/toadstool/half_line",
+    "top": "branch/toadstool/cross",
+    "bottom": "branch/toadstool/half_line",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "branch/willow": {
+    "texture": "branch/willow/half_line",
+    "top": "branch/willow/cross",
+    "bottom": "branch/willow/half_line",
+    "model": "cube",
+    "rotation": "branch",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cactus": {
+    "texture": "cactus",
+    "top": "cactus_top",
+    "bottom": "cactus_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cactus_flower": {
+    "texture": "cactus_flower",
+    "top": "cactus_flower_top",
+    "bottom": "cactus_flower_top",
+    "model": "flower/cactus",
+    "rotation": "direction",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "candy_cane_block": {
+    "texture": "candy_cane_block",
+    "top": "candy_cane_block",
+    "bottom": "candy_cane_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "castilleja": {
+    "texture": "castilleja",
+    "top": "castilleja_top",
+    "bottom": "castilleja_top",
+    "model": "flower/castelleja",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "cave_sprouts": {
+    "texture": "cave_sprouts",
+    "top": "cave_sprouts",
+    "bottom": "cave_sprouts",
+    "model": "cross",
+    "rotation": "direction",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "chain/iron": {
+    "texture": "chain/iron",
+    "top": "chain/iron",
+    "bottom": "chain/iron",
+    "model": "chain",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/aqua": {
+    "texture": "chalk/aqua",
+    "top": "chalk/aqua",
+    "bottom": "chalk/aqua",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/black": {
+    "texture": "chalk/black",
+    "top": "chalk/black",
+    "bottom": "chalk/black",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/blue": {
+    "texture": "chalk/blue",
+    "top": "chalk/blue",
+    "bottom": "chalk/blue",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/brown": {
+    "texture": "chalk/brown",
+    "top": "chalk/brown",
+    "bottom": "chalk/brown",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/crimson": {
+    "texture": "chalk/crimson",
+    "top": "chalk/crimson",
+    "bottom": "chalk/crimson",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/cyan": {
+    "texture": "chalk/cyan",
+    "top": "chalk/cyan",
+    "bottom": "chalk/cyan",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/dark_grey": {
+    "texture": "chalk/dark_grey",
+    "top": "chalk/dark_grey",
+    "bottom": "chalk/dark_grey",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/green": {
+    "texture": "chalk/green",
+    "top": "chalk/green",
+    "bottom": "chalk/green",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/grey": {
+    "texture": "chalk/grey",
+    "top": "chalk/grey",
+    "bottom": "chalk/grey",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/indigo": {
+    "texture": "chalk/indigo",
+    "top": "chalk/indigo",
+    "bottom": "chalk/indigo",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/lime": {
+    "texture": "chalk/lime",
+    "top": "chalk/lime",
+    "bottom": "chalk/lime",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/magenta": {
+    "texture": "chalk/magenta",
+    "top": "chalk/magenta",
+    "bottom": "chalk/magenta",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/orange": {
+    "texture": "chalk/orange",
+    "top": "chalk/orange",
+    "bottom": "chalk/orange",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/pink": {
+    "texture": "chalk/pink",
+    "top": "chalk/pink",
+    "bottom": "chalk/pink",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/purple": {
+    "texture": "chalk/purple",
+    "top": "chalk/purple",
+    "bottom": "chalk/purple",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/red": {
+    "texture": "chalk/red",
+    "top": "chalk/red",
+    "bottom": "chalk/red",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/violet": {
+    "texture": "chalk/violet",
+    "top": "chalk/violet",
+    "bottom": "chalk/violet",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/viridian": {
+    "texture": "chalk/viridian",
+    "top": "chalk/viridian",
+    "bottom": "chalk/viridian",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/white": {
+    "texture": "chalk/white",
+    "top": "chalk/white",
+    "bottom": "chalk/white",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chalk/yellow": {
+    "texture": "chalk/yellow",
+    "top": "chalk/yellow",
+    "bottom": "chalk/yellow",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chest/baobab": {
+    "texture": "chest/baobab/back",
+    "top": "chest/baobab/top",
+    "bottom": "chest/baobab/bottom",
+    "model": "cube",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chest/birch": {
+    "texture": "chest/birch/back",
+    "top": "chest/birch/top",
+    "bottom": "chest/birch/bottom",
+    "model": "cube",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chest/cirrus": {
+    "texture": "chest/cirrus/back",
+    "top": "chest/cirrus/top",
+    "bottom": "chest/cirrus/bottom",
+    "model": "cube",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chest/mahogany": {
+    "texture": "chest/mahogany/back",
+    "top": "chest/mahogany/top",
+    "bottom": "chest/mahogany/bottom",
+    "model": "cube",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chest/oak": {
+    "texture": "chest/oak/back",
+    "top": "chest/oak/top",
+    "bottom": "chest/oak/bottom",
+    "model": "cube",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chest/palm": {
+    "texture": "chest/palm/back",
+    "top": "chest/palm/top",
+    "bottom": "chest/palm/bottom",
+    "model": "cube",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chest/pine": {
+    "texture": "chest/pine/back",
+    "top": "chest/pine/top",
+    "bottom": "chest/pine/bottom",
+    "model": "cube",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chest/willow": {
+    "texture": "chest/willow/back",
+    "top": "chest/willow/top",
+    "bottom": "chest/willow/bottom",
+    "model": "cube",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "chimney": {
+    "texture": "chimney/side",
+    "top": "chimney/top",
+    "bottom": "chimney/bottom",
+    "model": "chimney",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "clay": {
+    "texture": "clay",
+    "top": "clay",
+    "bottom": "clay",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/aqua": {
+    "texture": "cloth/aqua",
+    "top": "cloth/aqua",
+    "bottom": "cloth/aqua",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/black": {
+    "texture": "cloth/black",
+    "top": "cloth/black",
+    "bottom": "cloth/black",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/aqua": {
+    "texture": "cloth/aqua",
+    "top": "cloth/aqua",
+    "bottom": "cloth/aqua",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/black": {
+    "texture": "cloth/black",
+    "top": "cloth/black",
+    "bottom": "cloth/black",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/blue": {
+    "texture": "cloth/blue",
+    "top": "cloth/blue",
+    "bottom": "cloth/blue",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/brown": {
+    "texture": "cloth/brown",
+    "top": "cloth/brown",
+    "bottom": "cloth/brown",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/crimson": {
+    "texture": "cloth/crimson",
+    "top": "cloth/crimson",
+    "bottom": "cloth/crimson",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/cyan": {
+    "texture": "cloth/cyan",
+    "top": "cloth/cyan",
+    "bottom": "cloth/cyan",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/dark_grey": {
+    "texture": "cloth/dark_grey",
+    "top": "cloth/dark_grey",
+    "bottom": "cloth/dark_grey",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/green": {
+    "texture": "cloth/green",
+    "top": "cloth/green",
+    "bottom": "cloth/green",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/grey": {
+    "texture": "cloth/grey",
+    "top": "cloth/grey",
+    "bottom": "cloth/grey",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/indigo": {
+    "texture": "cloth/indigo",
+    "top": "cloth/indigo",
+    "bottom": "cloth/indigo",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/lime": {
+    "texture": "cloth/lime",
+    "top": "cloth/lime",
+    "bottom": "cloth/lime",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/magenta": {
+    "texture": "cloth/magenta",
+    "top": "cloth/magenta",
+    "bottom": "cloth/magenta",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/orange": {
+    "texture": "cloth/orange",
+    "top": "cloth/orange",
+    "bottom": "cloth/orange",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/pink": {
+    "texture": "cloth/pink",
+    "top": "cloth/pink",
+    "bottom": "cloth/pink",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/purple": {
+    "texture": "cloth/purple",
+    "top": "cloth/purple",
+    "bottom": "cloth/purple",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/red": {
+    "texture": "cloth/red",
+    "top": "cloth/red",
+    "bottom": "cloth/red",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/violet": {
+    "texture": "cloth/violet",
+    "top": "cloth/violet",
+    "bottom": "cloth/violet",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/viridian": {
+    "texture": "cloth/viridian",
+    "top": "cloth/viridian",
+    "bottom": "cloth/viridian",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/white": {
+    "texture": "cloth/white",
+    "top": "cloth/white",
+    "bottom": "cloth/white",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/block/yellow": {
+    "texture": "cloth/yellow",
+    "top": "cloth/yellow",
+    "bottom": "cloth/yellow",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/blue": {
+    "texture": "cloth/blue",
+    "top": "cloth/blue",
+    "bottom": "cloth/blue",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/brown": {
+    "texture": "cloth/brown",
+    "top": "cloth/brown",
+    "bottom": "cloth/brown",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/crimson": {
+    "texture": "cloth/crimson",
+    "top": "cloth/crimson",
+    "bottom": "cloth/crimson",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/cyan": {
+    "texture": "cloth/cyan",
+    "top": "cloth/cyan",
+    "bottom": "cloth/cyan",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/dark_grey": {
+    "texture": "cloth/dark_grey",
+    "top": "cloth/dark_grey",
+    "bottom": "cloth/dark_grey",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/green": {
+    "texture": "cloth/green",
+    "top": "cloth/green",
+    "bottom": "cloth/green",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/grey": {
+    "texture": "cloth/grey",
+    "top": "cloth/grey",
+    "bottom": "cloth/grey",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/indigo": {
+    "texture": "cloth/indigo",
+    "top": "cloth/indigo",
+    "bottom": "cloth/indigo",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/lime": {
+    "texture": "cloth/lime",
+    "top": "cloth/lime",
+    "bottom": "cloth/lime",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/magenta": {
+    "texture": "cloth/magenta",
+    "top": "cloth/magenta",
+    "bottom": "cloth/magenta",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/orange": {
+    "texture": "cloth/orange",
+    "top": "cloth/orange",
+    "bottom": "cloth/orange",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/pink": {
+    "texture": "cloth/pink",
+    "top": "cloth/pink",
+    "bottom": "cloth/pink",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/purple": {
+    "texture": "cloth/purple",
+    "top": "cloth/purple",
+    "bottom": "cloth/purple",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/red": {
+    "texture": "cloth/red",
+    "top": "cloth/red",
+    "bottom": "cloth/red",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/violet": {
+    "texture": "cloth/violet",
+    "top": "cloth/violet",
+    "bottom": "cloth/violet",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/viridian": {
+    "texture": "cloth/viridian",
+    "top": "cloth/viridian",
+    "bottom": "cloth/viridian",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/white": {
+    "texture": "cloth/white",
+    "top": "cloth/white",
+    "bottom": "cloth/white",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cloth/yellow": {
+    "texture": "cloth/yellow",
+    "top": "cloth/yellow",
+    "bottom": "cloth/yellow",
+    "model": "carpet",
+    "rotation": "carpet",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "coal_block": {
+    "texture": "coal_block",
+    "top": "coal_block",
+    "bottom": "coal_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "coal_ore": {
+    "texture": "coal_ore",
+    "top": "coal_ore",
+    "bottom": "coal_ore",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "copper_block": {
+    "texture": "copper_block",
+    "top": "copper_block",
+    "bottom": "copper_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "copper_ore": {
+    "texture": "copper_ore",
+    "top": "copper_ore",
+    "bottom": "copper_ore",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cornflower": {
+    "texture": "cornflower",
+    "top": "cornflower_top",
+    "bottom": "cornflower_top",
+    "model": "flower/cornflower",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "cut_amber_block": {
+    "texture": "cut_amber_block",
+    "top": "cut_amber_block",
+    "bottom": "cut_amber_block",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "cut_diamond_block": {
+    "texture": "cut_diamond_block",
+    "top": "cut_diamond_block",
+    "bottom": "cut_diamond_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cut_jade_block": {
+    "texture": "cut_jade_block",
+    "top": "cut_jade_block",
+    "bottom": "cut_jade_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "cut_ruby_block": {
+    "texture": "cut_ruby_block",
+    "top": "cut_ruby_block",
+    "bottom": "cut_ruby_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "daffodil": {
+    "texture": "daffodil",
+    "top": "daffodil_top",
+    "bottom": "daffodil_top",
+    "model": "flower/daffodil",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "daisies": {
+    "texture": "daisies",
+    "top": "daisies",
+    "bottom": "daisies",
+    "model": "plane",
+    "rotation": "carpet",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "dandelions": {
+    "texture": "dandelions",
+    "top": "dandelions",
+    "bottom": "dandelions",
+    "model": "plane",
+    "rotation": "carpet",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "dead_leaf_pile": {
+    "texture": "dead_leaf_pile/1",
+    "top": "dead_leaf_pile/1",
+    "bottom": "dead_leaf_pile/1",
+    "model": "cube",
+    "rotation": "texture_pile",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "diamond_block": {
+    "texture": "diamond_block",
+    "top": "diamond_block",
+    "bottom": "diamond_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "diamond_ore": {
+    "texture": "diamond_ore",
+    "top": "diamond_ore",
+    "bottom": "diamond_ore",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "dirt": {
+    "texture": "dirt",
+    "top": "dirt",
+    "bottom": "dirt",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "duckweed": {
+    "texture": "duckweed/1",
+    "top": "duckweed/1",
+    "bottom": "duckweed/1",
+    "model": "cube",
+    "rotation": "texture_pile",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "fence/baobab": {
+    "texture": "fence/baobab",
+    "top": "fence/top/baobab",
+    "bottom": "fence/top/baobab",
+    "model": "fence",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "fence/birch": {
+    "texture": "fence/birch",
+    "top": "fence/top/birch",
+    "bottom": "fence/top/birch",
+    "model": "fence",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "fence/cirrus": {
+    "texture": "fence/cirrus",
+    "top": "fence/top/cirrus",
+    "bottom": "fence/top/cirrus",
+    "model": "fence",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "fence/mahogany": {
+    "texture": "fence/mahogany",
+    "top": "fence/top/mahogany",
+    "bottom": "fence/top/mahogany",
+    "model": "fence",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "fence/oak": {
+    "texture": "fence/oak",
+    "top": "fence/top/oak",
+    "bottom": "fence/top/oak",
+    "model": "fence",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "fence/palm": {
+    "texture": "fence/palm",
+    "top": "fence/top/palm",
+    "bottom": "fence/top/palm",
+    "model": "fence",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "fence/pine": {
+    "texture": "fence/pine",
+    "top": "fence/top/pine",
+    "bottom": "fence/top/pine",
+    "model": "fence",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "fence/willow": {
+    "texture": "fence/willow",
+    "top": "fence/top/willow",
+    "bottom": "fence/top/willow",
+    "model": "fence",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "fern": {
+    "texture": "fern",
+    "top": "fern",
+    "bottom": "fern",
+    "model": "fern",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "ferrock/bricks": {
+    "texture": "ferrock/bricks",
+    "top": "ferrock/bricks",
+    "bottom": "ferrock/bricks",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "ferrock/pillar": {
+    "texture": "ferrock/pillar",
+    "top": "ferrock/pillar_top",
+    "bottom": "ferrock/pillar_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "ferrock/rough": {
+    "texture": "ferrock/rough",
+    "top": "ferrock/rough",
+    "bottom": "ferrock/rough",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "ferrock/smooth": {
+    "texture": "ferrock/smooth",
+    "top": "ferrock/smooth",
+    "bottom": "ferrock/smooth",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "ferrock/tile": {
+    "texture": "ferrock/tile",
+    "top": "ferrock/tile",
+    "bottom": "ferrock/tile",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "ferrock/wall": {
+    "texture": "ferrock/wall",
+    "top": "ferrock/wall_top",
+    "bottom": "ferrock/wall_top",
+    "model": "wall",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "fog/blue": {
+    "texture": "fog/blue",
+    "top": "fog/blue",
+    "bottom": "fog/blue",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "fog/cyan": {
+    "texture": "fog/cyan",
+    "top": "fog/cyan",
+    "bottom": "fog/cyan",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "fog/green": {
+    "texture": "fog/green",
+    "top": "fog/green",
+    "bottom": "fog/green",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "fog/magenta": {
+    "texture": "fog/magenta",
+    "top": "fog/magenta",
+    "bottom": "fog/magenta",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "fog/red": {
+    "texture": "fog/red",
+    "top": "fog/red",
+    "bottom": "fog/red",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "fog/yellow": {
+    "texture": "fog/yellow",
+    "top": "fog/yellow",
+    "bottom": "fog/yellow",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "frost": {
+    "texture": "frost",
+    "top": "frost",
+    "bottom": "frost",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "furnace": {
+    "texture": "furnace/back",
+    "top": "furnace/top",
+    "bottom": "furnace/bottom",
+    "model": "cube",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glacite/bricks": {
+    "texture": "glacite/bricks",
+    "top": "glacite/bricks",
+    "bottom": "glacite/bricks",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glacite/pillar": {
+    "texture": "glacite/pillar",
+    "top": "glacite/pillar_top",
+    "bottom": "glacite/pillar_bottom",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glacite/rough": {
+    "texture": "glacite/rough",
+    "top": "glacite/rough",
+    "bottom": "glacite/rough",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glacite/smooth": {
+    "texture": "glacite/smooth",
+    "top": "glacite/smooth",
+    "bottom": "glacite/smooth",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glacite/tile": {
+    "texture": "glacite/tile",
+    "top": "glacite/tile",
+    "bottom": "glacite/tile",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glacite/wall": {
+    "texture": "glacite/wall",
+    "top": "glacite/wall_top",
+    "bottom": "glacite/wall_top",
+    "model": "wall",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glass/aqua": {
+    "texture": "glass/aqua",
+    "top": "glass/aqua",
+    "bottom": "glass/aqua",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/black": {
+    "texture": "glass/black",
+    "top": "glass/black",
+    "bottom": "glass/black",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/blue": {
+    "texture": "glass/blue",
+    "top": "glass/blue",
+    "bottom": "glass/blue",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/brown": {
+    "texture": "glass/brown",
+    "top": "glass/brown",
+    "bottom": "glass/brown",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/crimson": {
+    "texture": "glass/crimson",
+    "top": "glass/crimson",
+    "bottom": "glass/crimson",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/cyan": {
+    "texture": "glass/cyan",
+    "top": "glass/cyan",
+    "bottom": "glass/cyan",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/dark_grey": {
+    "texture": "glass/dark_grey",
+    "top": "glass/dark_grey",
+    "bottom": "glass/dark_grey",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/green": {
+    "texture": "glass/green",
+    "top": "glass/green",
+    "bottom": "glass/green",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/grey": {
+    "texture": "glass/grey",
+    "top": "glass/grey",
+    "bottom": "glass/grey",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/indigo": {
+    "texture": "glass/indigo",
+    "top": "glass/indigo",
+    "bottom": "glass/indigo",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/lime": {
+    "texture": "glass/lime",
+    "top": "glass/lime",
+    "bottom": "glass/lime",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/magenta": {
+    "texture": "glass/magenta",
+    "top": "glass/magenta",
+    "bottom": "glass/magenta",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/orange": {
+    "texture": "glass/orange",
+    "top": "glass/orange",
+    "bottom": "glass/orange",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/pink": {
+    "texture": "glass/pink",
+    "top": "glass/pink",
+    "bottom": "glass/pink",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/purple": {
+    "texture": "glass/purple",
+    "top": "glass/purple",
+    "bottom": "glass/purple",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/red": {
+    "texture": "glass/red",
+    "top": "glass/red",
+    "bottom": "glass/red",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/uranium": {
+    "texture": "glass/uranium",
+    "top": "glass/uranium",
+    "bottom": "glass/uranium",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/violet": {
+    "texture": "glass/violet",
+    "top": "glass/violet",
+    "bottom": "glass/violet",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/viridian": {
+    "texture": "glass/viridian",
+    "top": "glass/viridian",
+    "bottom": "glass/viridian",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/white": {
+    "texture": "glass/white",
+    "top": "glass/white",
+    "bottom": "glass/white",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glass/yellow": {
+    "texture": "glass/yellow",
+    "top": "glass/yellow",
+    "bottom": "glass/yellow",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "glimmergill": {
+    "texture": "glimmergill_side",
+    "top": "glimmergill_top",
+    "bottom": "glimmergill_bottom",
+    "model": "cube",
+    "rotation": "torch",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "glimmergill_cap": {
+    "texture": "glimmergill_cap",
+    "top": "glimmergill_cap",
+    "bottom": "glimmergill_cap",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glimmergill_stem": {
+    "texture": "glimmergill_stem",
+    "top": "glimmergill_stem",
+    "bottom": "glimmergill_stem",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/aqua": {
+    "texture": "glow_crystal/aqua",
+    "top": "glow_crystal/aqua",
+    "bottom": "glow_crystal/aqua",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/black": {
+    "texture": "glow_crystal/black",
+    "top": "glow_crystal/black",
+    "bottom": "glow_crystal/black",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/blue": {
+    "texture": "glow_crystal/blue",
+    "top": "glow_crystal/blue",
+    "bottom": "glow_crystal/blue",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/brown": {
+    "texture": "glow_crystal/brown",
+    "top": "glow_crystal/brown",
+    "bottom": "glow_crystal/brown",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/crimson": {
+    "texture": "glow_crystal/crimson",
+    "top": "glow_crystal/crimson",
+    "bottom": "glow_crystal/crimson",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/cyan": {
+    "texture": "glow_crystal/cyan",
+    "top": "glow_crystal/cyan",
+    "bottom": "glow_crystal/cyan",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/dark_grey": {
+    "texture": "glow_crystal/dark_grey",
+    "top": "glow_crystal/dark_grey",
+    "bottom": "glow_crystal/dark_grey",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/green": {
+    "texture": "glow_crystal/green",
+    "top": "glow_crystal/green",
+    "bottom": "glow_crystal/green",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/grey": {
+    "texture": "glow_crystal/grey",
+    "top": "glow_crystal/grey",
+    "bottom": "glow_crystal/grey",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/indigo": {
+    "texture": "glow_crystal/indigo",
+    "top": "glow_crystal/indigo",
+    "bottom": "glow_crystal/indigo",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/lime": {
+    "texture": "glow_crystal/lime",
+    "top": "glow_crystal/lime",
+    "bottom": "glow_crystal/lime",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/magenta": {
+    "texture": "glow_crystal/magenta",
+    "top": "glow_crystal/magenta",
+    "bottom": "glow_crystal/magenta",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/orange": {
+    "texture": "glow_crystal/orange",
+    "top": "glow_crystal/orange",
+    "bottom": "glow_crystal/orange",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/pink": {
+    "texture": "glow_crystal/pink",
+    "top": "glow_crystal/pink",
+    "bottom": "glow_crystal/pink",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/purple": {
+    "texture": "glow_crystal/purple",
+    "top": "glow_crystal/purple",
+    "bottom": "glow_crystal/purple",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/red": {
+    "texture": "glow_crystal/red",
+    "top": "glow_crystal/red",
+    "bottom": "glow_crystal/red",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/violet": {
+    "texture": "glow_crystal/violet",
+    "top": "glow_crystal/violet",
+    "bottom": "glow_crystal/violet",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/viridian": {
+    "texture": "glow_crystal/viridian",
+    "top": "glow_crystal/viridian",
+    "bottom": "glow_crystal/viridian",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/white": {
+    "texture": "glow_crystal/white",
+    "top": "glow_crystal/white",
+    "bottom": "glow_crystal/white",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "glow_crystal/yellow": {
+    "texture": "glow_crystal/yellow",
+    "top": "glow_crystal/yellow",
+    "bottom": "glow_crystal/yellow",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "gold_block": {
+    "texture": "gold_block",
+    "top": "gold_block",
+    "bottom": "gold_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "gold_ore": {
+    "texture": "gold_ore",
+    "top": "gold_ore",
+    "bottom": "gold_ore",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "grass/arid": {
+    "texture": "grass/arid",
+    "top": "grass/arid",
+    "bottom": "sand",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "grass/cold": {
+    "texture": "grass/cold",
+    "top": "grass/cold",
+    "bottom": "permafrost",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "grass/dew": {
+    "texture": "grass/dew",
+    "top": "grass/dew",
+    "bottom": "clay",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "grass/dry": {
+    "texture": "grass/dry",
+    "top": "grass/dry",
+    "bottom": "dirt",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "grass/lush": {
+    "texture": "grass/lush",
+    "top": "grass/lush",
+    "bottom": "mud",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "grass/sky": {
+    "texture": "grass/sky",
+    "top": "grass/sky",
+    "bottom": "aerosoil",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "grass/temperate": {
+    "texture": "grass/temperate",
+    "top": "grass/temperate",
+    "bottom": "soil",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "grass/vegetation/arid": {
+    "texture": "grass/vegetation/arid",
+    "top": "grass/vegetation/arid",
+    "bottom": "grass/vegetation/arid",
+    "model": "cross",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "grass/vegetation/cold": {
+    "texture": "grass/vegetation/cold",
+    "top": "grass/vegetation/cold",
+    "bottom": "grass/vegetation/cold",
+    "model": "cross",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "grass/vegetation/dew": {
+    "texture": "grass/vegetation/dew",
+    "top": "grass/vegetation/dew",
+    "bottom": "grass/vegetation/dew",
+    "model": "cross",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "grass/vegetation/dry": {
+    "texture": "grass/vegetation/dry",
+    "top": "grass/vegetation/dry",
+    "bottom": "grass/vegetation/dry",
+    "model": "cross",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "grass/vegetation/lush": {
+    "texture": "grass/vegetation/lush",
+    "top": "grass/vegetation/lush",
+    "bottom": "grass/vegetation/lush",
+    "model": "cross",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "grass/vegetation/sky": {
+    "texture": "grass/vegetation/sky",
+    "top": "grass/vegetation/sky",
+    "bottom": "grass/vegetation/sky",
+    "model": "cross",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "grass/vegetation/temperate": {
+    "texture": "grass/vegetation/temperate",
+    "top": "grass/vegetation/temperate",
+    "bottom": "grass/vegetation/temperate",
+    "model": "cross",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "gravel": {
+    "texture": "gravel",
+    "top": "gravel",
+    "bottom": "gravel",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "hibiscus": {
+    "texture": "hibiscus",
+    "top": "hibiscus_top",
+    "bottom": "hibiscus_top",
+    "model": "flower/height_8",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "ice": {
+    "texture": "ice",
+    "top": "ice",
+    "bottom": "ice",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "iron_block": {
+    "texture": "iron_block",
+    "top": "iron_block",
+    "bottom": "iron_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "iron_ore": {
+    "texture": "iron_ore",
+    "top": "iron_ore",
+    "bottom": "iron_ore",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "ivy": {
+    "texture": "ivy",
+    "top": "ivy",
+    "bottom": "ivy",
+    "model": "plane",
+    "rotation": "carpet",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "jade_block": {
+    "texture": "jade_block",
+    "top": "jade_block",
+    "bottom": "jade_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "jade_ore": {
+    "texture": "jade_ore",
+    "top": "jade_ore",
+    "bottom": "jade_ore",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "kamacite": {
+    "texture": "kamacite",
+    "top": "kamacite",
+    "bottom": "kamacite",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "kiln": {
+    "texture": "kiln/back",
+    "top": "kiln/top",
+    "bottom": "kiln/bottom",
+    "model": "cube",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "lamp": {
+    "texture": "lamp",
+    "top": "lamp_top",
+    "bottom": "lamp_top",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "lantern/coal": {
+    "texture": "lantern/coal/side",
+    "top": "lantern/coal/top",
+    "bottom": "lantern/coal/top",
+    "model": "cube",
+    "rotation": "sign",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "lantern/sulfur": {
+    "texture": "lantern/sulfur/side",
+    "top": "lantern/sulfur/top",
+    "bottom": "lantern/sulfur/top",
+    "model": "cube",
+    "rotation": "sign",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "lava": {
+    "texture": "lava",
+    "top": "lava",
+    "bottom": "lava",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "leaves/baobab": {
+    "texture": "leaves/baobab",
+    "top": "leaves/baobab",
+    "bottom": "leaves/baobab",
+    "model": "cube",
+    "rotation": "decayable",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "leaves/birch": {
+    "texture": "leaves/birch",
+    "top": "leaves/birch",
+    "bottom": "leaves/birch",
+    "model": "cube",
+    "rotation": "decayable",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "leaves/cirrus": {
+    "texture": "leaves/cirrus",
+    "top": "leaves/cirrus",
+    "bottom": "leaves/cirrus",
+    "model": "cube",
+    "rotation": "decayable",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "leaves/dead": {
+    "texture": "leaves/dead",
+    "top": "leaves/dead",
+    "bottom": "leaves/dead",
+    "model": "cube",
+    "rotation": "decayable",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "leaves/mahogany": {
+    "texture": "leaves/mahogany",
+    "top": "leaves/mahogany",
+    "bottom": "leaves/mahogany",
+    "model": "cube",
+    "rotation": "decayable",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "leaves/oak": {
+    "texture": "leaves/oak",
+    "top": "leaves/oak",
+    "bottom": "leaves/oak",
+    "model": "cube",
+    "rotation": "decayable",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "leaves/opaque/baobab": {
+    "texture": "leaves/opaque/baobab",
+    "top": "leaves/opaque/baobab",
+    "bottom": "leaves/opaque/baobab",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "leaves/opaque/birch": {
+    "texture": "leaves/opaque/birch",
+    "top": "leaves/opaque/birch",
+    "bottom": "leaves/opaque/birch",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "leaves/opaque/cirrus": {
+    "texture": "leaves/opaque/cirrus",
+    "top": "leaves/opaque/cirrus",
+    "bottom": "leaves/opaque/cirrus",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "leaves/opaque/dead": {
+    "texture": "leaves/opaque/dead",
+    "top": "leaves/opaque/dead",
+    "bottom": "leaves/opaque/dead",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "leaves/opaque/mahogany": {
+    "texture": "leaves/opaque/mahogany",
+    "top": "leaves/opaque/mahogany",
+    "bottom": "leaves/opaque/mahogany",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "leaves/opaque/oak": {
+    "texture": "leaves/opaque/oak",
+    "top": "leaves/opaque/oak",
+    "bottom": "leaves/opaque/oak",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "leaves/opaque/palm": {
+    "texture": "leaves/opaque/palm",
+    "top": "leaves/opaque/palm",
+    "bottom": "leaves/opaque/palm",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "leaves/opaque/pine": {
+    "texture": "leaves/opaque/pine",
+    "top": "leaves/opaque/pine",
+    "bottom": "leaves/opaque/pine",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "leaves/opaque/red": {
+    "texture": "leaves/opaque/red",
+    "top": "leaves/opaque/red",
+    "bottom": "leaves/opaque/red",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "leaves/opaque/willow": {
+    "texture": "leaves/opaque/willow",
+    "top": "leaves/opaque/willow",
+    "bottom": "leaves/opaque/willow",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "leaves/opaque/yellow": {
+    "texture": "leaves/opaque/yellow",
+    "top": "leaves/opaque/yellow",
+    "bottom": "leaves/opaque/yellow",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "leaves/palm": {
+    "texture": "leaves/palm",
+    "top": "leaves/palm",
+    "bottom": "leaves/palm",
+    "model": "cube_hanging_planes",
+    "rotation": "decayable",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "leaves/pine": {
+    "texture": "leaves/pine",
+    "top": "leaves/pine",
+    "bottom": "leaves/pine",
+    "model": "cube",
+    "rotation": "decayable",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "leaves/red": {
+    "texture": "leaves/red",
+    "top": "leaves/red",
+    "bottom": "leaves/red",
+    "model": "cube",
+    "rotation": "decayable",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "leaves/willow": {
+    "texture": "leaves/willow",
+    "top": "leaves/willow",
+    "bottom": "leaves/willow",
+    "model": "cube",
+    "rotation": "decayable",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "leaves/yellow": {
+    "texture": "leaves/yellow",
+    "top": "leaves/yellow",
+    "bottom": "leaves/yellow",
+    "model": "cube",
+    "rotation": "decayable",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "lily_pad": {
+    "texture": "lily_pad",
+    "top": "lily_pad",
+    "bottom": "lily_pad",
+    "model": "plane",
+    "rotation": "planar",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "limestone/bricks": {
+    "texture": "limestone/bricks",
+    "top": "limestone/bricks",
+    "bottom": "limestone/bricks",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "limestone/pillar": {
+    "texture": "limestone/pillar",
+    "top": "limestone/pillar_top",
+    "bottom": "limestone/pillar_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "limestone/rough": {
+    "texture": "limestone/rough",
+    "top": "limestone/rough",
+    "bottom": "limestone/rough",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "limestone/smooth": {
+    "texture": "limestone/smooth",
+    "top": "limestone/smooth",
+    "bottom": "limestone/smooth",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "limestone/tile": {
+    "texture": "limestone/tile",
+    "top": "limestone/tile",
+    "bottom": "limestone/tile",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "limestone/wall": {
+    "texture": "limestone/wall",
+    "top": "limestone/wall_top",
+    "bottom": "limestone/wall_top",
+    "model": "wall",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "log/baobab": {
+    "texture": "log/baobab/line",
+    "top": "log/baobab/top",
+    "bottom": "log/baobab/line",
+    "model": "cube",
+    "rotation": "log",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "log/birch": {
+    "texture": "log/birch/line",
+    "top": "log/birch/top",
+    "bottom": "log/birch/line",
+    "model": "cube",
+    "rotation": "log",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "log/bolete": {
+    "texture": "log/bolete/line",
+    "top": "log/bolete/top",
+    "bottom": "log/bolete/line",
+    "model": "cube",
+    "rotation": "log",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "log/cactus": {
+    "texture": "log/cactus/line",
+    "top": "log/cactus/top",
+    "bottom": "log/cactus/line",
+    "model": "cube",
+    "rotation": "log",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "log/cirrus": {
+    "texture": "log/cirrus/line",
+    "top": "log/cirrus/top",
+    "bottom": "log/cirrus/line",
+    "model": "cube",
+    "rotation": "log",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "log/glimmergill": {
+    "texture": "log/glimmergill/line",
+    "top": "log/glimmergill/top",
+    "bottom": "log/glimmergill/line",
+    "model": "cube",
+    "rotation": "log",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "log/mahogany": {
+    "texture": "log/mahogany/line",
+    "top": "log/mahogany/top",
+    "bottom": "log/mahogany/line",
+    "model": "cube",
+    "rotation": "log",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "log/oak": {
+    "texture": "log/oak/line",
+    "top": "log/oak/top",
+    "bottom": "log/oak/line",
+    "model": "cube",
+    "rotation": "log",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "log/palm": {
+    "texture": "log/palm/line",
+    "top": "log/palm/top",
+    "bottom": "log/palm/line",
+    "model": "cube",
+    "rotation": "log",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "log/pine": {
+    "texture": "log/pine/line",
+    "top": "log/pine/top",
+    "bottom": "log/pine/line",
+    "model": "cube",
+    "rotation": "log",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "log/toadstool": {
+    "texture": "log/toadstool/line",
+    "top": "log/toadstool/top",
+    "bottom": "log/toadstool/line",
+    "model": "cube",
+    "rotation": "log",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "log/willow": {
+    "texture": "log/willow/line",
+    "top": "log/willow/top",
+    "bottom": "log/willow/line",
+    "model": "cube",
+    "rotation": "log",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "lumiflora": {
+    "texture": "lumiflora",
+    "top": "lumiflora_top",
+    "bottom": "lumiflora_top",
+    "model": "flower/height_8",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "magma": {
+    "texture": "magma",
+    "top": "magma",
+    "bottom": "magma",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "mahogany_log": {
+    "texture": "mahogany_log",
+    "top": "mahogany_log_top",
+    "bottom": "mahogany_log_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "mahogany_top": {
+    "texture": "mahogany_log",
+    "top": "mahogany_log",
+    "bottom": "mahogany_log_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "marble/bricks": {
+    "texture": "marble/bricks",
+    "top": "marble/bricks",
+    "bottom": "marble/bricks",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "marble/pillar": {
+    "texture": "marble/pillar",
+    "top": "marble/pillar_top",
+    "bottom": "marble/pillar_bottom",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "marble/rough": {
+    "texture": "marble/rough",
+    "top": "marble/rough",
+    "bottom": "marble/rough",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "marble/smooth": {
+    "texture": "marble/smooth",
+    "top": "marble/smooth",
+    "bottom": "marble/smooth",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "marble/tile": {
+    "texture": "marble/tile",
+    "top": "marble/tile",
+    "bottom": "marble/tile",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "marble/wall": {
+    "texture": "marble/wall",
+    "top": "marble/wall_top",
+    "bottom": "marble/wall_top",
+    "model": "wall",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "marigold": {
+    "texture": "marigold",
+    "top": "marigold",
+    "bottom": "marigold",
+    "model": "cross",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "meteorite_block": {
+    "texture": "meteorite_block",
+    "top": "meteorite_block",
+    "bottom": "meteorite_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "meteorite_ore": {
+    "texture": "meteorite_ore",
+    "top": "meteorite_ore",
+    "bottom": "meteorite_ore",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "monstera": {
+    "texture": "monstera/stem",
+    "top": "monstera/leaf",
+    "bottom": "monstera/leaf_stem",
+    "model": "monstera",
+    "rotation": "planar",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "moss": {
+    "texture": "moss",
+    "top": "moss",
+    "bottom": "moss",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "mud": {
+    "texture": "mud",
+    "top": "mud",
+    "bottom": "mud",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "nimbusite/bricks": {
+    "texture": "nimbusite/bricks",
+    "top": "nimbusite/bricks",
+    "bottom": "nimbusite/bricks",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "nimbusite/pillar": {
+    "texture": "nimbusite/pillar",
+    "top": "nimbusite/pillar_top",
+    "bottom": "nimbusite/pillar_bottom",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "nimbusite/rough": {
+    "texture": "nimbusite/rough",
+    "top": "nimbusite/rough",
+    "bottom": "nimbusite/rough",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "nimbusite/smooth": {
+    "texture": "nimbusite/smooth",
+    "top": "nimbusite/smooth",
+    "bottom": "nimbusite/smooth",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "nimbusite/tile": {
+    "texture": "nimbusite/tile",
+    "top": "nimbusite/tile",
+    "bottom": "nimbusite/tile",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "nimbusite/wall": {
+    "texture": "nimbusite/wall",
+    "top": "nimbusite/wall_top",
+    "bottom": "nimbusite/wall_top",
+    "model": "wall",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "oak_log": {
+    "texture": "oak_log",
+    "top": "oak_log_top",
+    "bottom": "oak_log_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "oak_top": {
+    "texture": "oak_log",
+    "top": "oak_log",
+    "bottom": "oak_log_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "obsidian": {
+    "texture": "obsidian",
+    "top": "obsidian",
+    "bottom": "obsidian",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "osier": {
+    "texture": "osier",
+    "top": "osier",
+    "bottom": "osier",
+    "model": "plane",
+    "rotation": "carpet",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "pebbles": {
+    "texture": "pebbles",
+    "top": "pebbles",
+    "bottom": "pebbles",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "permafrost": {
+    "texture": "permafrost",
+    "top": "permafrost",
+    "bottom": "permafrost",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "pine_log": {
+    "texture": "pine_log",
+    "top": "pine_log_top",
+    "bottom": "pine_log_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "pine_top": {
+    "texture": "pine_log",
+    "top": "pine_log",
+    "bottom": "pine_log_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "planks/baobab": {
+    "texture": "planks/baobab",
+    "top": "planks/baobab",
+    "bottom": "planks/baobab",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "planks/birch": {
+    "texture": "planks/birch",
+    "top": "planks/birch",
+    "bottom": "planks/birch",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "planks/cirrus": {
+    "texture": "planks/cirrus",
+    "top": "planks/cirrus",
+    "bottom": "planks/cirrus",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "planks/mahogany": {
+    "texture": "planks/mahogany",
+    "top": "planks/mahogany",
+    "bottom": "planks/mahogany",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "planks/oak": {
+    "texture": "planks/oak",
+    "top": "planks/oak",
+    "bottom": "planks/oak",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "planks/palm": {
+    "texture": "planks/palm",
+    "top": "planks/palm",
+    "bottom": "planks/palm",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "planks/pine": {
+    "texture": "planks/pine",
+    "top": "planks/pine",
+    "bottom": "planks/pine",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "planks/willow": {
+    "texture": "planks/willow",
+    "top": "planks/willow",
+    "bottom": "planks/willow",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "pyrolite/bricks": {
+    "texture": "pyrolite/bricks",
+    "top": "pyrolite/bricks",
+    "bottom": "pyrolite/bricks",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "pyrolite/pillar": {
+    "texture": "pyrolite/pillar",
+    "top": "pyrolite/pillar_top",
+    "bottom": "pyrolite/pillar_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "pyrolite/rough": {
+    "texture": "pyrolite/rough",
+    "top": "pyrolite/rough",
+    "bottom": "pyrolite/rough",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "pyrolite/smooth": {
+    "texture": "pyrolite/smooth",
+    "top": "pyrolite/smooth",
+    "bottom": "pyrolite/smooth",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "pyrolite/tile": {
+    "texture": "pyrolite/tile",
+    "top": "pyrolite/tile",
+    "bottom": "pyrolite/tile",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "pyrolite/wall": {
+    "texture": "pyrolite/wall",
+    "top": "pyrolite/wall_top",
+    "bottom": "pyrolite/wall_top",
+    "model": "wall",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "red_leaf_pile": {
+    "texture": "red_leaf_pile/1",
+    "top": "red_leaf_pile/1",
+    "bottom": "red_leaf_pile/1",
+    "model": "cube",
+    "rotation": "texture_pile",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "resin": {
+    "texture": "resin",
+    "top": "resin",
+    "bottom": "resin",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "resin_block": {
+    "texture": "resin_block",
+    "top": "resin_block",
+    "bottom": "resin_block",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "ruby_block": {
+    "texture": "ruby_block",
+    "top": "ruby_block",
+    "bottom": "ruby_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "ruby_ore": {
+    "texture": "ruby_ore",
+    "top": "ruby_ore",
+    "bottom": "ruby_ore",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sand": {
+    "texture": "sand",
+    "top": "sand",
+    "bottom": "sand",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sandstone/bricks": {
+    "texture": "sandstone/bricks",
+    "top": "sandstone/bricks",
+    "bottom": "sandstone/bricks",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sandstone/pillar": {
+    "texture": "sandstone/pillar",
+    "top": "sandstone/pillar_top",
+    "bottom": "sandstone/pillar_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sandstone/rough": {
+    "texture": "sandstone/rough",
+    "top": "sandstone/rough",
+    "bottom": "sandstone/rough",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sandstone/smooth": {
+    "texture": "sandstone/smooth",
+    "top": "sandstone/smooth",
+    "bottom": "sandstone/smooth",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sandstone/tile": {
+    "texture": "sandstone/tile",
+    "top": "sandstone/tile",
+    "bottom": "sandstone/tile",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sandstone/wall": {
+    "texture": "sandstone/wall",
+    "top": "sandstone/wall_top",
+    "bottom": "sandstone/wall_top",
+    "model": "wall",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/aqua": {
+    "texture": "sbb/child/side/aqua",
+    "top": "sbb/child/top/aqua",
+    "bottom": "sbb/child/bottom/aqua",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/black": {
+    "texture": "sbb/child/side/black",
+    "top": "sbb/child/top/black",
+    "bottom": "sbb/child/bottom/black",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/blue": {
+    "texture": "sbb/child/side/blue",
+    "top": "sbb/child/top/blue",
+    "bottom": "sbb/child/bottom/blue",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/brown": {
+    "texture": "sbb/child/side/brown",
+    "top": "sbb/child/top/brown",
+    "bottom": "sbb/child/bottom/brown",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/crimson": {
+    "texture": "sbb/child/side/crimson",
+    "top": "sbb/child/top/crimson",
+    "bottom": "sbb/child/bottom/crimson",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/cyan": {
+    "texture": "sbb/child/side/cyan",
+    "top": "sbb/child/top/cyan",
+    "bottom": "sbb/child/bottom/cyan",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/dark_grey": {
+    "texture": "sbb/child/side/dark_grey",
+    "top": "sbb/child/top/dark_grey",
+    "bottom": "sbb/child/bottom/dark_grey",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/green": {
+    "texture": "sbb/child/side/green",
+    "top": "sbb/child/top/green",
+    "bottom": "sbb/child/bottom/green",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/grey": {
+    "texture": "sbb/child/side/grey",
+    "top": "sbb/child/top/grey",
+    "bottom": "sbb/child/bottom/grey",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/indigo": {
+    "texture": "sbb/child/side/indigo",
+    "top": "sbb/child/top/indigo",
+    "bottom": "sbb/child/bottom/indigo",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/lime": {
+    "texture": "sbb/child/side/lime",
+    "top": "sbb/child/top/lime",
+    "bottom": "sbb/child/bottom/lime",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/magenta": {
+    "texture": "sbb/child/side/magenta",
+    "top": "sbb/child/top/magenta",
+    "bottom": "sbb/child/bottom/magenta",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/orange": {
+    "texture": "sbb/child/side/orange",
+    "top": "sbb/child/top/orange",
+    "bottom": "sbb/child/bottom/orange",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/pink": {
+    "texture": "sbb/child/side/pink",
+    "top": "sbb/child/top/pink",
+    "bottom": "sbb/child/bottom/pink",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/purple": {
+    "texture": "sbb/child/side/purple",
+    "top": "sbb/child/top/purple",
+    "bottom": "sbb/child/bottom/purple",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/red": {
+    "texture": "sbb/child/side/red",
+    "top": "sbb/child/top/red",
+    "bottom": "sbb/child/bottom/red",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/violet": {
+    "texture": "sbb/child/side/violet",
+    "top": "sbb/child/top/violet",
+    "bottom": "sbb/child/bottom/violet",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/viridian": {
+    "texture": "sbb/child/side/viridian",
+    "top": "sbb/child/top/viridian",
+    "bottom": "sbb/child/bottom/viridian",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/white": {
+    "texture": "sbb/child/side/white",
+    "top": "sbb/child/top/white",
+    "bottom": "sbb/child/bottom/white",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/child/yellow": {
+    "texture": "sbb/child/side/yellow",
+    "top": "sbb/child/top/yellow",
+    "bottom": "sbb/child/bottom/yellow",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sbb/origin": {
+    "texture": "sbb/origin_side",
+    "top": "sbb/origin_top",
+    "bottom": "sbb/origin_bottom",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sign/baobab": {
+    "texture": "sign/baobab",
+    "top": "sign/baobab",
+    "bottom": "sign/baobab",
+    "model": "cube",
+    "rotation": "sign",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "sign/birch": {
+    "texture": "sign/birch",
+    "top": "sign/birch",
+    "bottom": "sign/birch",
+    "model": "cube",
+    "rotation": "sign",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "sign/cirrus": {
+    "texture": "sign/cirrus",
+    "top": "sign/cirrus",
+    "bottom": "sign/cirrus",
+    "model": "cube",
+    "rotation": "sign",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "sign/mahogany": {
+    "texture": "sign/mahogany",
+    "top": "sign/mahogany",
+    "bottom": "sign/mahogany",
+    "model": "cube",
+    "rotation": "sign",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "sign/oak": {
+    "texture": "sign/oak",
+    "top": "sign/oak",
+    "bottom": "sign/oak",
+    "model": "cube",
+    "rotation": "sign",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "sign/palm": {
+    "texture": "sign/palm",
+    "top": "sign/palm",
+    "bottom": "sign/palm",
+    "model": "cube",
+    "rotation": "sign",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "sign/pine": {
+    "texture": "sign/pine",
+    "top": "sign/pine",
+    "bottom": "sign/pine",
+    "model": "cube",
+    "rotation": "sign",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "sign/willow": {
+    "texture": "sign/willow",
+    "top": "sign/willow",
+    "bottom": "sign/willow",
+    "model": "cube",
+    "rotation": "sign",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "silver_block": {
+    "texture": "silver_block",
+    "top": "silver_block",
+    "bottom": "silver_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "silver_ore": {
+    "texture": "silver_ore",
+    "top": "silver_ore",
+    "bottom": "silver_ore",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "slate/bricks": {
+    "texture": "slate/bricks",
+    "top": "slate/bricks",
+    "bottom": "slate/bricks",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "slate/pillar": {
+    "texture": "slate/pillar",
+    "top": "slate/pillar_top",
+    "bottom": "slate/pillar_bottom",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "slate/rough": {
+    "texture": "slate/rough",
+    "top": "slate/rough",
+    "bottom": "slate/rough",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "slate/smooth": {
+    "texture": "slate/smooth",
+    "top": "slate/smooth",
+    "bottom": "slate/smooth",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "slate/tile": {
+    "texture": "slate/tile",
+    "top": "slate/tile",
+    "bottom": "slate/tile",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "slate/wall": {
+    "texture": "slate/wall",
+    "top": "slate/wall_top",
+    "bottom": "slate/wall_top",
+    "model": "wall",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "snow": {
+    "texture": "snow",
+    "top": "snow",
+    "bottom": "snow",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "soil": {
+    "texture": "soil",
+    "top": "soil",
+    "bottom": "soil",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sulfur_block": {
+    "texture": "sulfur_block",
+    "top": "sulfur_block",
+    "bottom": "sulfur_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sulfur_lamp": {
+    "texture": "sulfur_lamp",
+    "top": "sulfur_lamp_top",
+    "bottom": "sulfur_lamp_top",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sulfur_ore": {
+    "texture": "sulfur_ore",
+    "top": "sulfur_ore",
+    "bottom": "sulfur_ore",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "sulfur_torch": {
+    "texture": "sulfur_torch",
+    "top": "sulfur_torch",
+    "bottom": "sulfur_torch",
+    "model": "cube",
+    "rotation": "torch",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "terracotta/bricks": {
+    "texture": "terracotta/bricks",
+    "top": "terracotta/bricks",
+    "bottom": "terracotta/bricks",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "terracotta/pillar": {
+    "texture": "terracotta/pillar",
+    "top": "terracotta/pillar_top",
+    "bottom": "terracotta/pillar_bottom",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "terracotta/rough": {
+    "texture": "terracotta/rough",
+    "top": "terracotta/rough",
+    "bottom": "terracotta/rough",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "terracotta/smooth": {
+    "texture": "terracotta/smooth",
+    "top": "terracotta/smooth",
+    "bottom": "terracotta/smooth",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "terracotta/tile": {
+    "texture": "terracotta/tile",
+    "top": "terracotta/tile",
+    "bottom": "terracotta/tile",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "terracotta/wall": {
+    "texture": "terracotta/wall",
+    "top": "terracotta/wall_top",
+    "bottom": "terracotta/wall_top",
+    "model": "wall",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "toadstool": {
+    "texture": "toadstool_side",
+    "top": "toadstool_top",
+    "bottom": "toadstool_bottom",
+    "model": "cube",
+    "rotation": "torch",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "toadstool_cap": {
+    "texture": "toadstool_cap",
+    "top": "toadstool_cap",
+    "bottom": "toadstool_cap",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "toadstool_stem": {
+    "texture": "toadstool_stem",
+    "top": "toadstool_stem",
+    "bottom": "toadstool_stem",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "torch/lumi": {
+    "texture": "torch/lumi",
+    "top": "torch/lumi",
+    "bottom": "torch/lumi",
+    "model": "cube",
+    "rotation": "torch",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "torch": {
+    "texture": "torch",
+    "top": "torch",
+    "bottom": "torch",
+    "model": "cube",
+    "rotation": "torch",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "trumpet_lily": {
+    "texture": "trumpet_lily",
+    "top": "trumpet_lily_top",
+    "bottom": "trumpet_lily_top",
+    "model": "flower/trumpet_lily",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "tussock": {
+    "texture": "tussock",
+    "top": "tussock",
+    "bottom": "tussock",
+    "model": "cross",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "uranium_block": {
+    "texture": "uranium_block",
+    "top": "uranium_block",
+    "bottom": "uranium_block",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "uranium_ore": {
+    "texture": "uranium_ore",
+    "top": "uranium_ore",
+    "bottom": "uranium_ore",
+    "model": "cube",
+    "rotation": "ore",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "vetch": {
+    "texture": "vetch",
+    "top": "vetch",
+    "bottom": "vetch",
+    "model": "cross",
+    "rotation": "no_rotation",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "vine/cirrus": {
+    "texture": "vine/cirrus/bottom",
+    "top": "vine/cirrus/bottom",
+    "bottom": "vine/cirrus/bottom",
+    "model": "cube",
+    "rotation": "hanging",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "vine/glimmer_worms": {
+    "texture": "vine/glimmer_worms/bottom",
+    "top": "vine/glimmer_worms/bottom",
+    "bottom": "vine/glimmer_worms/bottom",
+    "model": "cube",
+    "rotation": "hanging",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "vine/mahogany": {
+    "texture": "vine/mahogany/bottom",
+    "top": "vine/mahogany/bottom",
+    "bottom": "vine/mahogany/bottom",
+    "model": "cube",
+    "rotation": "hanging",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "vine/willow": {
+    "texture": "vine/willow/bottom",
+    "top": "vine/willow/bottom",
+    "bottom": "vine/willow/bottom",
+    "model": "cube",
+    "rotation": "hanging",
+    "transparent": false,
+    "viewThrough": true
+  },
+  "void": {
+    "texture": "void",
+    "top": "void",
+    "bottom": "void",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": true
+  },
+  "voidstone/bricks": {
+    "texture": "voidstone/bricks",
+    "top": "voidstone/bricks",
+    "bottom": "voidstone/bricks",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "voidstone/pillar": {
+    "texture": "voidstone/pillar",
+    "top": "voidstone/pillar_top",
+    "bottom": "voidstone/pillar_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "voidstone/rough": {
+    "texture": "voidstone/rough",
+    "top": "voidstone/rough",
+    "bottom": "voidstone/rough",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "voidstone/smooth": {
+    "texture": "voidstone/smooth",
+    "top": "voidstone/smooth",
+    "bottom": "voidstone/smooth",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "voidstone/tile": {
+    "texture": "voidstone/tile",
+    "top": "voidstone/tile",
+    "bottom": "voidstone/tile",
+    "model": "cube",
+    "rotation": "stairs",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "voidstone/wall": {
+    "texture": "voidstone/wall",
+    "top": "voidstone/wall_top",
+    "bottom": "voidstone/wall_top",
+    "model": "wall",
+    "rotation": "fence",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "water": {
+    "texture": "water",
+    "top": "water",
+    "bottom": "water",
+    "model": "cube",
+    "rotation": "no_rotation",
+    "transparent": true,
+    "viewThrough": false
+  },
+  "willow_log": {
+    "texture": "willow_log",
+    "top": "willow_log_top",
+    "bottom": "willow_log_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "willow_top": {
+    "texture": "willow_log",
+    "top": "willow_log",
+    "bottom": "willow_log_top",
+    "model": "cube",
+    "rotation": "direction",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "workbench": {
+    "texture": "workbench_back",
+    "top": "workbench_top",
+    "bottom": "workbench_bottom",
+    "model": "cube",
+    "rotation": "planar",
+    "transparent": false,
+    "viewThrough": false
+  },
+  "yellow_leaf_pile": {
+    "texture": "yellow_leaf_pile/1",
+    "top": "yellow_leaf_pile/1",
+    "bottom": "yellow_leaf_pile/1",
+    "model": "cube",
+    "rotation": "texture_pile",
+    "transparent": true,
+    "viewThrough": true
+  }
+}
