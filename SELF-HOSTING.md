@@ -59,6 +59,9 @@ To make a new account the changelog admin:
 Server owners must reissue their server API tokens. Passkeys must be
 re-registered.
 
+See [PASSWORD-RESET.md](PASSWORD-RESET.md) for listing users and resetting a
+password.
+
 ## Notes
 
 - The database is a community content snapshot, not a production backup.
