@@ -142,6 +142,7 @@ function renderCreateConnectionMethodChips() {
   });
 }
 
+const CUBBIE_DOWNLOAD_VERSION = "1.3.2";
 const CUBBIE_BUILDS = [
   { id: "win", label: "Windows", file: "cubbie-win-x64.exe" },
   { id: "mac-arm", label: "macOS (Apple Silicon)", file: "cubbie-macos-arm64" },
@@ -165,14 +166,14 @@ function setupCubbieDownload() {
 
   const detected = detectCubbiePlatform();
   const primary = CUBBIE_BUILDS.find((b) => b.id === detected) || CUBBIE_BUILDS[3];
-  btn.href = `/downloads/cubbie/${primary.file}`;
+  btn.href = `/downloads/cubbie/${primary.file}?v=${CUBBIE_DOWNLOAD_VERSION}`;
   btn.textContent = `Download Cubbie for ${primary.label}`;
 
   const others = CUBBIE_BUILDS.filter((b) => b.id !== primary.id);
   otherPlatforms.innerHTML = "Other platforms: ";
   others.forEach((b, i) => {
     const a = document.createElement("a");
-    a.href = `/downloads/cubbie/${b.file}`;
+    a.href = `/downloads/cubbie/${b.file}?v=${CUBBIE_DOWNLOAD_VERSION}`;
     a.textContent = b.label;
     a.setAttribute("download", "");
     otherPlatforms.appendChild(a);

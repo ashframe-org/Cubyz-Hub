@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cubyz:meteorite",
+    "tags": []
+  },
+  {
+    "id": "cubyz:oak",
+    "tags": [
+      "oak"
+    ]
+  },
+  {
+    "id": "cubyz:rare",
+    "tags": []
+  },
+  {
+    "id": "cubyz:snowy",
+    "tags": [
+      "snowy"
+    ]
+  }
+]

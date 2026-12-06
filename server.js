@@ -38,6 +38,10 @@ const STATIC_ASSET_MAX_AGE_MS = 30 * 24 * 60 * 60 * 1000;
 function setStaticCacheHeaders(res, filePath) {
   if (/\.html?$/i.test(filePath)) {
     res.setHeader("Cache-Control", "public, max-age=60");
+  } else if (/\/downloads\//i.test(filePath)) {
+    // Binaries are replaced under the same filename, so keep this short.
+    // The download links also carry ?v=<release> to defeat old caches.
+    res.setHeader("Cache-Control", "public, max-age=300");
   } else {
     res.setHeader("Cache-Control", `public, max-age=${STATIC_ASSET_MAX_AGE_MS / 1000}, immutable`);
   }

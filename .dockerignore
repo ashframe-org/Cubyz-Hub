@@ -1,0 +1,26 @@
+node_modules
+.git
+.env
+uploads
+avatars
+banners
+data
+*.db
+# Live data must never bake into the image: the compose checkout keeps it
+# under runtime/ (mounted into the container at runtime), and bare patterns
+# above don't match nested paths — without these lines every build snapshots
+# the live DB + user uploads into the image layers (stale, bloated, and a
+# user-data leak to anyone with image access).
+runtime/
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/*.sqlite
+# Other live/local artefacts that must never bake into an image:
+# stale DB copies (password hashes), editor/OS junk, recycle dir and logs.
+**/*.db.bak
+*.db.bak
+**/.DS_Store
+**/.trash-*
+**/*.log
+db-backups/

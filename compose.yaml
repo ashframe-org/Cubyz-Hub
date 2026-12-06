@@ -1,0 +1,52 @@
+services:
+  addons:
+    build: .
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DOMAIN: https://addons.ashframe.net
+      SESSION_SECRET: ${SESSION_SECRET:?Set SESSION_SECRET in .env}
+      # Keep the DB inside the mounted runtime/ directory (rather than the
+      # container's cwd) so SQLite's -wal and -shm sidecar files live on the
+      # host too.
+      DB_PATH: /app/runtime/cubyzhub.db
+    ports:
+      - "127.0.0.1:3000:3000"
+    # Cap the container's own memory so a leak can't take the whole VPS
+    # (host only has ~2GB total) and bound log growth so json-file logs
+    # don't grow without limit over months of uptime.
+    mem_limit: 1g
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    # Container-level health: hits the /health route (liveness + DB read).
+    # Uses node itself since the slim image ships no curl/wget.
+    healthcheck:
+      test: ["CMD-SHELL", "node -e \"fetch('http://127.0.0.1:3000/health').then((r) => { if (!r.ok) process.exit(1); }).catch(() => process.exit(1))\""]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    volumes:
+      # Mount the whole runtime/ directory (not just the DB file): SQLite in
+      # WAL mode writes cubyzhub.db-wal / -shm beside the DB, so a single-file
+      # bind mount stranded those in the container layer and a throwaway
+      # `docker compose run` container's writes were silently discarded on
+      # exit. With the directory mounted they persist on the host.
+      - ./runtime:/app/runtime
+      - ./runtime/uploads:/app/uploads
+      - ./runtime/avatars:/app/avatars
+      - ./runtime/banners:/app/banners
+      - ./runtime/data:/app/data
+      # Addon Creator's Cubyz game-version snapshots. The whole directory is
+      # mounted under /creator/gamedata and each subfolder is one game version
+      # (e.g. gamedata/unreleased/, gamedata/0.3.0/). The creator reads it via
+      # public/creator/app-core.js gameDataUrl() -> `gamedata/<VERSION_PATH>/...`,
+      # relative to index.html's URL. Volume-mounted rather than baked into the
+      # image: adding a version is now just dropping another folder in here,
+      # with no compose.yaml change. Regenerate a snapshot from a Cubyz checkout
+      # with `node scripts/build-creator-data.js <checkout> runtime/creator-data/<version>`.
+      - ./runtime/creator-data:/app/public/creator/gamedata
