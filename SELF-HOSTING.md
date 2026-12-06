@@ -1,71 +1,121 @@
-# Cubyz Hub — community self-hosting snapshot
+# Run Cubyz Hub
 
-This branch is a self-hostable snapshot of the live Cubyz Hub site, including the
-community database and player uploads. Account credentials and private records
-were intentionally removed before publishing.
-
-## What is included
-
-- The Cubyz Hub app source (AGPL-3.0-only).
-- `runtime/cubyzhub.db`: 111 users, 35 addons, 21 models, 5 servers, plus forum,
-  comments, likes, follows, versions and other community content.
-- `runtime/uploads/`, `runtime/avatars/`, `runtime/banners/` and
-  `runtime/creator-data/`.
-- `Dockerfile`, `compose.yaml`, `scripts/` and database init/backup helpers.
-
-## What was removed
-
-- `.env` and the production `SESSION_SECRET`.
-- `runtime/data/sessions.sqlite` (session keys).
-- Every account password (replaced with an unknown random value), security
-  questions, security answers and recovery-code hashes.
-- Passkeys and `server_api_tokens`.
-- Private notifications, creator invites, feedback and active-session metrics.
-- Server player-name lists.
-- `public/downloads/` (Cubbie binaries) and `public/models-official/`
-  (third-party assets) are not part of this repository.
-
-## Run it
+## Configure
 
 ```bash
 cp .env.example .env
-# Set a new SESSION_SECRET, for example:
-#   SESSION_SECRET=$(openssl rand -hex 32)
-# Set DOMAIN to the public URL, and ADMIN_USERNAME to your account name.
+```
+
+Set in `.env`:
+
+```ini
+DOMAIN=https://your.domain
+SESSION_SECRET=<openssl rand -hex 32>
+ADMIN_USERNAME=yourusername
+```
+
+HTTPS is required for login. Session cookies are `Secure` in production, so plain HTTP will not keep a login.
+
+## Build and start
+
+```bash
 docker compose up -d --build
 ```
 
-The app listens on `127.0.0.1:3000`. Put Caddy, nginx or another reverse proxy
-in front of it, for example:
+## Rebuild
+
+```bash
+docker compose up -d --build
+```
+
+Clean rebuild:
+
+```bash
+docker compose build --no-cache && docker compose up -d
+```
+
+## Logs, restart, stop
+
+```bash
+docker compose logs -f --tail=100
+docker compose restart
+docker compose down
+```
+
+## Port forwarding and HTTPS
+
+The app listens on `127.0.0.1:3000`. Do not expose it directly.
+
+Caddy:
 
 ```caddyfile
-addons.example.com {
+your.domain {
     reverse_proxy 127.0.0.1:3000
 }
 ```
 
-## Accounts
+- Open TCP 80 and 443 on the host firewall.
+- Forward TCP 80 and 443 on the router to this host, or use Cloudflare Tunnel.
+- Cloudflare DNS: proxy the record and set SSL/TLS to **Full (strict)**.
+- Set `DOMAIN` to the same `https://` URL.
 
-Existing users cannot log in with their old passwords: all password hashes,
-security answers and recovery codes were removed. They can register again, or
-the host can reset a chosen account directly in the database.
+## Direct port
 
-To make a new account the changelog admin:
+Change `compose.yaml`:
 
-1. Register a new account.
-2. Set `ADMIN_USERNAME=<that username>` in `.env`.
-3. Recreate the container: `docker compose up -d`.
+```yaml
+ports:
+  - "3000:3000"
+```
 
-Server owners must reissue their server API tokens. Passkeys must be
-re-registered.
+Then open TCP 3000 on the firewall and forward TCP 3000 on the router.
 
-See [PASSWORD-RESET.md](PASSWORD-RESET.md) for listing users and resetting a
-password.
+Login will not work over plain HTTP. Use HTTPS.
+
+## Passwords
+
+List users:
+
+```bash
+docker compose exec addons node scripts/reset-password.js --list
+```
+
+Reset a user (prints a temporary password and clears their sessions):
+
+```bash
+docker compose exec addons node scripts/reset-password.js <username>
+```
+
+Set a specific password:
+
+```bash
+docker compose exec addons node scripts/reset-password.js <username> 'new-password'
+```
+
+Keep sessions:
+
+```bash
+docker compose exec addons node scripts/reset-password.js <username> --no-sessions
+```
+
+If `SQLITE_READONLY`:
+
+```bash
+docker compose exec --user "$(id -u):$(id -g)" addons \
+  node scripts/reset-password.js <username>
+```
+
+## Admin
+
+Set `ADMIN_USERNAME` in `.env` to a registered username, then:
+
+```bash
+docker compose up -d
+```
 
 ## Notes
 
-- The database is a community content snapshot, not a production backup.
-- Branding and trademark terms are described in `BRAND.md`; the code is
-  AGPL-3.0-only.
-- This is a snapshot branch: do not pull it over a live `runtime/` directory
-  without backing that directory up first.
+- Existing usernames are reserved. Reset the account instead of registering it again.
+- Passkeys and server API tokens are not included. Reissue them.
+- Cubbie binaries and official models are not in this repository.
+- Manual database reset: see `PASSWORD-RESET.md`.
